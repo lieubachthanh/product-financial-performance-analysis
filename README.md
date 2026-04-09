@@ -199,6 +199,8 @@ from sklearn.preprocessing import LabelEncoder, OneHotEncoder
 | 5 | **Product Strategy (BCG)** | BCG Matrix theo Sub-Category |
 | 6 | **Time Series & Trends** | Xu hướng theo thời gian, dự báo 6 tháng |
 
+![product finance BI](./assets/productFinanceBI.png)
+
 ### KPI Cards — Trang Executive Overview
 
 | KPI | Giá trị thực | Mục tiêu | Trạng thái |
@@ -437,7 +439,8 @@ Mở Power BI Desktop
 → Transform Data (Power Query) → thực hiện các bước trong Section 7.1 của Design Doc
 → Xây dựng các trang dashboard theo đặc tả trong PowerBI_Dashboard_Design_Specification_v3.docx
 ```
-![product finance BI](./assets/product finance BI.png)
+
+
 
 
 ---
